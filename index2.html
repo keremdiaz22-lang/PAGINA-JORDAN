@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministerios El Jordán - Un Llamado a la Restauración</title>
+    <!-- Favicon (Icono de la pestaña usando tu logo transparente) -->
+    <link rel="icon" type="image/png" href="LOGO.jpg">
+    <!-- Tailwind CSS desde internet -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Configuración de colores personalizados basados en tu logo
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        jordanBlue: '#0c1e36',   /* Azul marino profundo de tu logo */
+                        jordanGold: '#e5a93b',   /* Dorado/Amarillo de las letras de tu logo */
+                        jordanLight: '#f4f6f9',  /* Fondo gris muy claro para contraste */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-jordanLight text-gray-800 font-sans scroll-smooth">
+
+    <!-- Menú de Navegación -->
+    <nav class="bg-jordanBlue text-white p-4 shadow-lg sticky top-0 z-50 border-b border-jordanGold/30">
+        <div class="container mx-auto flex justify-between items-center">
+            <!-- Logo y Nombre -->
+            <div class="flex items-center space-x-3">
+                <img src="LOGO1.png" alt="Logo El Jordán" class="w-10 h-10 object-contain">
+                <span class="text-lg font-bold tracking-wider text-jordanGold">Ministerios El Jordán</span>
+            </div>
+            <!-- Enlaces para computadora -->
+            <div class="hidden md:flex space-x-6 text-sm font-semibold">
+                <a href="#inicio" class="hover:text-jordanGold transition">Inicio</a>
+                <a href="#nosotros" class="hover:text-jordanGold transition">Nosotros</a>
+                <a href="#sedes" class="hover:text-jordanGold transition">Sedes</a>
+                <a href="#contacto" class="hover:text-jordanGold transition">Oración y Contacto</a>
+            </div>
+            <!-- Botón Facebook -->
+            <a href="https://www.facebook.com/ELJORDANcentroderestauracion?locale=es_LA" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-full text-xs font-bold transition flex items-center space-x-1">
+                <span>Facebook</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Sección de Bienvenida (Hero) -->
+    <header id="inicio" class="relative bg-jordanBlue text-white py-24 px-4 overflow-hidden text-center border-b-4 border-jordanGold">
+        <!-- Fondo decorativo suave -->
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#e5a93b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto flex flex-col items-center">
+            <!-- Logo Transparente y más grande -->
+            <img src="LOGO1.png" alt="Logo El Jordán" class="w-48 h-48 md:w-64 md:h-64 mb-6 object-contain">
+            
+            <h1 class="text-4xl md:text-6xl font-black text-jordanGold tracking-wide mb-2">MINISTERIOS EL JORDÁN</h1>
+            <p class="text-xl md:text-2xl font-light tracking-widest text-white uppercase mb-6">Un Llamado a la Restauración</p>
+            <div class="w-24 h-1 bg-jordanGold mb-8"></div>
+            
+            <p class="text-lg text-gray-300 max-w-2xl mb-8">
+                Bienvenidos a nuestra red de iglesias. Estamos comprometidos con llevar la palabra de Dios y restauración a cada rincón del país.
+            </p>
+            
+            <!-- Botón Transmisión en Vivo -->
+            <a href="https://www.facebook.com/ELJORDANcentroderestauracion?locale=es_LA" target="_blank" class="bg-jordanGold hover:bg-amber-600 text-jordanBlue font-bold px-8 py-4 rounded-lg shadow-xl transition transform hover:-translate-y-1 flex items-center space-x-2">
+                <span>🎥 Ver en Facebook Live</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="container mx-auto py-16 px-4 max-w-5xl">
+        <h2 class="text-3xl font-extrabold text-center text-jordanBlue mb-2">Nosotros</h2>
+        <p class="text-center text-gray-500 mb-12">Nuestros cimientos y liderazgo espiritual</p>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Tarjeta Pastores Fundadores -->
+            <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-jordanBlue text-center">
+                <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center text-gray-400">
+                    👤 <!-- Aquí podrás poner una foto de los pastores en el futuro -->
+                </div>
+                <h3 class="text-xl font-bold text-jordanBlue mb-2">Pastores Fundadores</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    Bajo la guía del Espíritu Santo, nuestros pastores generales iniciaron esta red con la visión de restaurar familias y levantar líderes para el servicio de la obra de Dios.
+                </p>
+            </div>
+
+            <!-- Tarjeta Visión de Red -->
+            <div class="bg-white p-8 rounded-xl shadow-md border-t-4 border-jordanGold text-center">
+                <div class="w-24 h-24 bg-gray-200 rounded-full mx-auto mb-4 flex items-center justify-center text-gray-400">
+                    🌍 <!-- Icono de red global -->
+                </div>
+                <h3 class="text-xl font-bold text-jordanBlue mb-2">Nuestra Visión de Red</h3>
+                <p class="text-gray-600 text-sm leading-relaxed">
+                    No somos solo una iglesia local; somos una familia presente en múltiples departamentos. Trabajamos en unidad con diferentes pastores locales para bendecir a cada comunidad.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sedes (Directorio por Departamentos) -->
+    <section id="sedes" class="bg-gray-200/50 py-16 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="text-3xl font-extrabold text-center text-jordanBlue mb-2">Nuestras Sedes</h2>
+            <p class="text-center text-gray-500 mb-12">Encuentra la iglesia de nuestra red más cercana a tu hogar</p>
+
+            <!-- DEPARTAMENTO: Ejemplo 1 -->
+            <div class="mb-12">
+                <h3 class="text-xl font-bold text-jordanBlue border-b-2 border-jordanGold pb-2 mb-6">📍 Departamento de Guatemala</h3>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Sede Central -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 flex flex-col justify-between">
+                        <div class="bg-jordanBlue p-4 text-white">
+                            <h4 class="font-bold text-lg text-jordanGold">Sede Central</h4>
+                            <p class="text-xs text-gray-300">Pastor General</p>
+                        </div>
+                        <div class="p-5 space-y-3 text-sm text-gray-600 flex-grow">
+                            <p><strong>Dirección:</strong> Dirección de la sede central aquí, Guatemala.</p>
+                            <p><strong>Horarios:</strong> Domingos 9:00 AM</p>
+                            <p><strong>Contacto:</strong> +502 0000-0000</p>
+                        </div>
+                        <div class="p-5 pt-0 flex space-x-2">
+                            <a href="https://maps.google.com" target="_blank" class="flex-1 text-center bg-gray-100 hover:bg-gray-200 text-gray-700 py-2 rounded text-xs font-bold transition">Ver Mapa</a>
+                            <a href="https://www.facebook.com/ELJORDANcentroderestauracion?locale=es_LA" target="_blank" class="flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white py-2 rounded text-xs font-bold transition">Facebook</a>
+                        </div>
+                    </div>
+
+                    <!-- Sede de ejemplo 2 -->
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden border border-gray-100 flex flex-col justify-between">
+                        <div class="bg-jordanBlue p-4 text-white">
+                            <h4 class="font-bold text-lg text-jordanGold">Sede Mixco</h4>
+                            <p class="text-xs text-gray-300">Pastor Asociado</p>
+                        </div>
+                        <div class="p-5 space-y-3 text-sm text-gray-600 flex-grow">
+                            <p><strong>Dirección:</strong> Dirección de Sede Mixco, Guatemala.</p>
+                            <p><strong>Horarios:</strong> Domingos 10:00 AM</p>
+                        </div>
+                        <div class="p-5 pt-0 flex space-x-2">
+                            <a href="#" class="flex-1 text-center bg-gray-100 hover:bg-gray-200 text-gray-700 py-2 rounded text-xs font-bold transition">Ver Mapa</a>
+                            <a href="https://www.facebook.com/ELJORDANcentroderestauracion?locale=es_LA" target="_blank" class="flex-1 text-center bg-blue-600 hover:bg-blue-700 text-white py-2 rounded text-xs font-bold transition">Facebook</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DEPARTAMENTO: Ejemplo 2 -->
+            <div>
+                <h3 class="text-xl font-bold text-jordanBlue border-b-2 border-jordanGold pb-2 mb-6">📍 Otros Departamentos</h3>
+                <p class="text-gray-500 italic text-sm text-center py-8 bg-white rounded-lg shadow-inner">
+                    Estamos organizando la información de las sedes de los demás departamentos. ¡Muy pronto estarán disponibles aquí!
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sección Oración y Contacto -->
+    <section id="contacto" class="container mx-auto py-16 px-4 max-w-lg">
+        <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+            <h2 class="text-2xl font-black text-jordanBlue text-center mb-2">¿Podemos orar por ti?</h2>
+            <p class="text-center text-sm text-gray-500 mb-8">Escribe tu necesidad. Tu mensaje llegará directamente a nuestro correo de forma privada.</p>
+            
+            <!-- Formulario conectado a tu correo exacto -->
+            <form action="https://formsubmit.co/iglesia.evang.minis.el.jordan@gmail.com" method="POST" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-1">Nombre Completo</label>
+                    <input type="text" name="nombre" required class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-jordanGold">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-gray-600 mb-1">Tu Petición de Oración</label>
+                    <textarea name="peticion" rows="4" required class="w-full p-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-jordanGold" placeholder="Escribe aquí los detalles por los que deseas que oremos..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-jordanBlue hover:bg-slate-800 text-white font-bold py-3 rounded-lg shadow-md transition uppercase tracking-wider text-sm">
+                    Enviar Petición de Oración
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer / Pie de página -->
+    <footer class="bg-jordanBlue text-gray-400 py-12 px-4 border-t-4 border-jordanGold">
+        <div class="container mx-auto max-w-5xl text-center space-y-6">
+            <div class="flex items-center justify-center space-x-2 text-white">
+                <img src="LOGO1.png" alt="Logo" class="w-8 h-8 object-contain">
+                <span class="font-bold tracking-wider text-jordanGold">Ministerios El Jordán</span>
+            </div>
+            
+            <div class="text-sm">
+                <p class="mb-1">📧 Correo Oficial: <a href="mailto:iglesia.evang.minis.el.jordan@gmail.com" class="text-white hover:underline">iglesia.evang.minis.el.jordan@gmail.com</a></p>
+                <p>📲 Sintonízanos en Facebook: <a href="https://www.facebook.com/ELJORDANcentroderestauracion?locale=es_LA" target="_blank" class="text-jordanGold hover:underline">El Jordán Centro de Restauración</a></p>
+            </div>
+
+            <div class="text-xs text-gray-500 pt-6 border-t border-gray-800">
+                &copy; 2026 Ministerios El Jordán. Todos los derechos reservados. <br>
+                Diseñado con un llamado a la restauración.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
